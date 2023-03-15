@@ -8,7 +8,8 @@ out/
 /broadcast/**/dry-run/
 
 # Dotenv file
-.env
 
 # ignore directories
 .history
+config.bat
+node_modules
